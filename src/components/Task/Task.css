@@ -1,0 +1,65 @@
+.task {
+  background-color: #252f88;
+  border-radius: 5px;
+  width: 600px;
+  transition: all 0.15s;
+}
+.task:hover {
+  transform: scale(1.02);
+}
+.completed {
+  background-color: #009620;
+  border-radius: 5px;
+  width: 600px;
+}
+
+.task .container {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  gap: 15px;
+}
+.task .content {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task .buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.buttons .btn {
+  min-width: 40px !important;
+  width: 40px;
+  height: 40px;
+  border: 1px solid black;
+  border-radius: 50%;
+  background-color: white;
+  cursor: pointer;
+}
+
+.buttons .btnDone {
+  border-color: rgb(104, 159, 57);
+}
+.buttons .btnDone:hover {
+}
+.buttons .btnEdit {
+  color: rgb(25, 118, 210);
+  border: rgb(25, 118, 210);
+}
+.buttons .btnEdit:hover {
+  color: rgba(25, 118, 210, 0.8);
+}
+
+.buttons .btnDelete {
+  color: rgb(210, 25, 25);
+  border: rgb(210, 25, 25);
+}
+.buttons .btnDelete:hover {
+  color: rgba(210, 25, 25, 0.8);
+}
